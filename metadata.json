@@ -1,0 +1,8 @@
+{
+  "name": "Mitigasi Bencana untuk Menunjang SDGs",
+  "description": "Media pembelajaran digital interaktif berbasis STEM untuk mata pelajaran Ilmu Pengetahuan Sosial (IPS) kelas IX SMP tentang mitigasi bencana alam dan pembangunan berkelanjutan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
